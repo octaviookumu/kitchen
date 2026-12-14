@@ -3,8 +3,8 @@ package handler
 import (
 	"context"
 
-	orders "github.com/octaviookumu/kitchen/services/common/genproto/order"
-	"github.com/octaviookumu/kitchen/services/order/types"
+	orders "github.com/octaviookumu/kitchen/service/common/genproto/order"
+	"github.com/octaviookumu/kitchen/service/order/types"
 	"google.golang.org/grpc"
 )
 

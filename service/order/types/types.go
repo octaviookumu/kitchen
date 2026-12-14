@@ -3,7 +3,7 @@ package types
 import (
 	"context"
 
-	orders "github.com/octaviookumu/kitchen/services/common/genproto/order"
+	orders "github.com/octaviookumu/kitchen/service/common/genproto/order"
 )
 
 type OrderService interface {

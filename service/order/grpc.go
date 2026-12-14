@@ -4,8 +4,8 @@ import (
 	"log"
 	"net"
 
-	handler "github.com/octaviookumu/kitchen/services/order/handler/order"
-	"github.com/octaviookumu/kitchen/services/order/service"
+	handler "github.com/octaviookumu/kitchen/service/order/handler/order"
+	"github.com/octaviookumu/kitchen/service/order/service"
 	"google.golang.org/grpc"
 )
 
