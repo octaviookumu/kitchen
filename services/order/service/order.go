@@ -3,7 +3,7 @@ package service
 import (
 	"context"
 
-	orders "github.com/octaviookumu/kitchen/service/common/genproto/order"
+	orders "github.com/octaviookumu/kitchen/services/common/genproto/order"
 )
 
 // will hold the business logic

@@ -4,8 +4,8 @@ import (
 	"log"
 	"net"
 
-	handler "github.com/octaviookumu/kitchen/service/order/handler/order"
-	"github.com/octaviookumu/kitchen/service/order/service"
+	handler "github.com/octaviookumu/kitchen/services/order/handler/order"
+	"github.com/octaviookumu/kitchen/services/order/service"
 	"google.golang.org/grpc"
 )
 
@@ -24,10 +24,10 @@ func (s *gRPCServer) Run() error {
 		log.Fatalf("failed to listen: %v", err)
 	}
 
-	grpcServer := grpc.NewServer()
-
 	// register our grpc services
 	orderService := service.NewOrderService()
+
+	grpcServer := grpc.NewServer()
 	handler.NewOrderGRPCHandler(grpcServer, orderService)
 
 	log.Println("starting grpc server on", s.addr)

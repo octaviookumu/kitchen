@@ -1,3 +1,9 @@
+run-order:
+	@go run services/order/*.go
+
+run-kitchen:
+	@go run services/kitchen/*.go
+
 gen:
 	@protoc \
 		--proto_path=protobuf protobuf/order.proto \
